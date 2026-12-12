@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Bloom Clock</title>
+		<style>
+			html, body { margin: 0; background: transparent; overflow: hidden; }
+			#clock {
+				position: absolute; top: 4px; left: 50%; transform: translateX(-50%);
+				padding: 3px 12px; border-radius: 999px;
+				background: rgba(0, 0, 0, 0.82); color: #fff;
+				font: 600 14px "Inter", "Segoe UI Variable Text", "Segoe UI", sans-serif;
+				font-variant-numeric: tabular-nums; letter-spacing: 0.02em; white-space: nowrap;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="clock"></div>
+		<script type="module" src="/src/clock-main.ts"></script>
+	</body>
+</html>
