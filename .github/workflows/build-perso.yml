@@ -19,7 +19,8 @@ jobs:
           workspaces: src-tauri
       - run: bun install
       - name: Build installer (unsigned, no updater artifacts)
-        run: bun tauri build --bundles nsis --config '{\"bundle\":{\"createUpdaterArtifacts\":false}}'
+        shell: bash
+        run: bun tauri build --bundles nsis --config '{"bundle":{"createUpdaterArtifacts":false}}'
       - uses: actions/upload-artifact@v4
         with:
           name: bloom-perso-setup
